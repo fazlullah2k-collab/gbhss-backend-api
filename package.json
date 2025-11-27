@@ -1,0 +1,17 @@
+{
+  "name": "gbhss-directus-backend",
+  "version": "1.0.0",
+  "description": "Directus backend for GBHSS Khanpur Mahar school portal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "directus start",
+    "seed": "directus seed"
+  },
+  "dependencies": {
+    "directus": "^10.10.1", 
+    "pg": "^8.11.3" 
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
